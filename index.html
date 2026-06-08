@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PHC Assessment Tools | Dammam Network</title>
+<style>
+:root{--navy:#0C2D48;--teal:#2A7AB5;--cyan:#3CC0D0;--bg:#F4F6F8;--card:#FFFFFF;--border:#E2E8F0;--muted:#64748B;--text:#1E293B;--shadow:0 2px 8px rgba(12,45,72,0.08);--shadow-lg:0 8px 24px rgba(12,45,72,0.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+.top-bar{background:var(--navy);color:#fff;padding:6px 24px;font-size:11px;display:flex;justify-content:space-between}
+header{background:linear-gradient(135deg,var(--navy) 0%,#144A74 60%,var(--teal) 100%);color:#fff;padding:40px 32px;text-align:center}
+header h1{font-size:26px;margin-bottom:8px}
+header p{opacity:0.9;font-size:14px;max-width:600px;margin:0 auto}
+.wrap{max-width:900px;margin:0 auto;padding:30px 16px}
+.tools-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.tool-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px 28px;box-shadow:var(--shadow);transition:all 0.3s;text-decoration:none;color:var(--text);display:block;position:relative;overflow:hidden}
+.tool-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:var(--teal)}
+.tool-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px}
+.tool-card:nth-child(1)::before{background:var(--teal)}
+.tool-card:nth-child(2)::before{background:var(--cyan)}
+.tool-card:nth-child(3)::before{background:#F59E0B}
+.tool-card:nth-child(4)::before{background:#10B981}
+.tool-card:nth-child(5)::before{background:#EF4444}
+.tool-card .num{display:inline-block;background:var(--navy);color:#fff;width:32px;height:32px;border-radius:50%;text-align:center;line-height:32px;font-weight:700;font-size:14px;margin-right:12px}
+.tool-card h2{display:inline;font-size:17px;color:var(--navy)}
+.tool-card .desc{color:var(--muted);font-size:14px;margin-top:8px;padding-left:44px}
+.tool-card .badge{display:inline-block;background:rgba(42,122,181,0.1);color:var(--teal);padding:3px 12px;border-radius:12px;font-size:11px;font-weight:600;margin-left:10px}
+.phase{margin:30px 0 14px;font-size:13px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:1px}
+.footer{text-align:center;padding:40px 20px;color:var(--muted);font-size:12px;line-height:1.8}
+.footer .project{font-weight:600;color:var(--navy)}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <span>Eastern Health Cluster | Dammam Network | Dental Center</span>
+  <span style="opacity:0.7">Phase 1 Assessment Tools</span>
+</div>
+<header>
+  <h1>PHC Assessment Tools</h1>
+  <p>5 standardized assessment instruments for evaluating PHC dental clinic infrastructure, practitioner competency, and training needs across the Dammam Network.</p>
+</header>
+<div class="wrap">
+  <div class="phase">Clinic Assessment</div>
+  <div class="tools-grid">
+    <a href="Tool_1_Infrastructure_Checklist.html" class="tool-card">
+      <span class="num">1</span><h2>Infrastructure & Materials Checklist</h2><span class="badge">Clinic Audit</span>
+      <div class="desc">Comprehensive audit of dental chairs, X-ray, VPT materials, sterilization, and restorative supplies. One per clinic.</div>
+    </a>
+  </div>
+  <div class="phase">Practitioner Assessment</div>
+  <div class="tools-grid">
+    <a href="Tool_2_Physician_Needs.html" class="tool-card">
+      <span class="num">2</span><h2>Physicians' Needs Questionnaire</h2><span class="badge">Needs Assessment</span>
+      <div class="desc">Referral reasons, training preferences, and preferred consultation channels.</div>
+    </a>
+    <a href="Tool_3_VPT_Competency.html" class="tool-card">
+      <span class="num">3</span><h2>VPT Clinical Competency Assessment</h2><span class="badge">Knowledge Test</span>
+      <div class="desc">9 MCQs + 2 case scenarios testing diagnosis, VPT procedure selection, and follow-up planning.</div>
+    </a>
+    <a href="Tool_4_Knowledge_Experience.html" class="tool-card">
+      <span class="num">4</span><h2>Knowledge & Experience Self-Assessment</h2><span class="badge">Self-Assessment</span>
+      <div class="desc">Confidence scale, procedure volume, and barrier identification.</div>
+    </a>
+    <a href="Tool_5_Interview_Guide.html" class="tool-card">
+      <span class="num">5</span><h2>Physician Interview Guide</h2><span class="badge">Structured Interview</span>
+      <div class="desc">Structured radio-button interview covering practice profile, referral decisions, willingness, and project expectations.</div>
+    </a>
+  </div>
+</div>
+<div class="footer">
+  <div class="project">PHC Dental Capacity Building Project | Dammam Network</div>
+  Eastern Health Cluster | Project Owner: Dr. Osamah Mohammed Alhazmi<br>
+  All tools are connected to the PHC Dashboard via Google Sheets webhook<br>
+  Version 2.0 | 2026
+</div>
+</body>
+</html>
